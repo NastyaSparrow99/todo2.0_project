@@ -18,11 +18,11 @@ const hasTasks = total > 0  // true если есть хотя бы одна з�
           type="button"
           onClick={onDeleteAllButtonClick}
         >
-          Удалить все
+          Удалить
         </button>
       )}
     </div>
-  
+  )
 }
 
 export default TodoInfo
